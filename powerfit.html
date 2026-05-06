@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PowerFit Gym</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0f0f0f;
+  color: #fff;
+}
+
+/* NAVBAR */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: rgba(0,0,0,0.85);
+  padding: 15px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff2d2d;
+}
+
+nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ff2d2d;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 60px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 10px 0 20px;
+  color: #ccc;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: #ff2d2d;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: #e60000;
+}
+
+/* SECTIONS */
+section {
+  padding: 90px 60px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 38px;
+  margin-bottom: 20px;
+  color: #ff2d2d;
+}
+
+p {
+  color: #ccc;
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: #222;
+}
+
+/* TRAINERS */
+.trainer img {
+  width: 100%;
+  border-radius: 10px;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* GALLERY */
+.gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* PRICE */
+.price {
+  font-size: 28px;
+  color: #ff2d2d;
+  margin: 10px 0;
+}
+
+/* FAQ */
+.faq {
+  text-align: left;
+  max-width: 800px;
+  margin: auto;
+}
+
+.faq h4 {
+  color: #fff;
+  margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+  background: #000;
+  padding: 25px;
+  text-align: center;
+  margin-top: 50px;
+  color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">PowerFit</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#trainers">Trainers</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#plans">Plans</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <h1>Build Your Body Strong</h1>
+  <p>Modern equipment • Expert trainers • Real results</p>
+  <button class="btn">Join Now</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    PowerFit Gym is a modern fitness center designed to help you transform your body and lifestyle.
+    We provide professional trainers, advanced machines, and a motivating environment for all fitness levels.
+  </p>
+</section>
+
+<!-- FACILITIES -->
+<section id="facilities">
+  <h2>Facilities</h2>
+  <div class="grid">
+    <div class="card">🏋️ Heavy Weight Training Zone</div>
+    <div class="card">🏃 Advanced Cardio Machines</div>
+    <div class="card">🧘 Yoga & Meditation Studio</div>
+    <div class="card">🥊 Boxing & MMA Arena</div>
+    <div class="card">🔥 Steam & Recovery Room</div>
+    <div class="card">🥤 Protein Shake Bar</div>
+  </div>
+</section>
+
+<!-- TRAINERS -->
+<section id="trainers">
+  <h2>Expert Trainers</h2>
+  <div class="grid">
+
+    <div class="card trainer">
+      <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=800&q=80">
+      <h3>John Smith</h3>
+      <p>Strength Coach</p>
+    </div>
+
+    <div class="card trainer">
+      <img src="https://images.unsplash.com/photo-1550345332-09e3ac987658?auto=format&fit=crop&w=800&q=80">
+      <h3>Sarah Khan</h3>
+      <p>Yoga Trainer</p>
+    </div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <h2>Gym Gallery</h2>
+  <div class="grid">
+    <img class="gallery" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80">
+    <img class="gallery" src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=80">
+    <img class="gallery" src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74?auto=format&fit=crop&w=800&q=80">
+  </div>
+</section>
+
+<!-- PLANS -->
+<section id="plans">
+  <h2>Membership Plans</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Basic</h3>
+      <div class="price">$10</div>
+      <p>Gym access + basic equipment</p>
+    </div>
+
+    <div class="card">
+      <h3>Standard</h3>
+      <div class="price">$25</div>
+      <p>Gym + trainer guidance + diet plan</p>
+    </div>
+
+    <div class="card">
+      <h3>Premium</h3>
+      <div class="price">$50</div>
+      <p>All facilities + personal coach</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <h2>FAQ</h2>
+  <div class="faq">
+    <h4>Do I need experience to join?</h4>
+    <p>No, beginners are welcome.</p>
+
+    <h4>Do you provide diet plans?</h4>
+    <p>Yes, customized diet plans are included in premium membership.</p>
+
+    <h4>What are gym timings?</h4>
+    <p>We are open 6AM to 11PM daily.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Us</h2>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:1000px;margin:auto;text-align:left;">
+
+    <!-- INFO SIDE -->
+    <div>
+      <h3 style="color:#ff2d2d;margin-bottom:15px;">Get In Touch</h3>
+      <p style="margin-bottom:15px;">We are here to help you start your fitness journey. Contact us anytime!</p>
+
+      <p>📍 Location: PowerFit Gym, Main City Road</p>
+      <p>📞 Phone: +92 300 1234567</p>
+      <p>📧 Email: info@powerfitgym.com</p>
+      <p>⏰ Timing: 6:00 AM - 11:00 PM</p>
+    </div>
+
+    <!-- FORM SIDE -->
+    <div style="background:#1a1a1a;padding:20px;border-radius:10px;">
+      <input type="text" placeholder="Your Name"
+        style="width:100%;padding:12px;margin-bottom:10px;border:none;border-radius:5px;">
+
+      <input type="email" placeholder="Your Email"
+        style="width:100%;padding:12px;margin-bottom:10px;border:none;border-radius:5px;">
+
+      <textarea rows="5" placeholder="Your Message"
+        style="width:100%;padding:12px;margin-bottom:10px;border:none;border-radius:5px;"></textarea>
+
+      <button class="btn" style="width:100%;">Send Message</button>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 PowerFit Gym | Designed for Fitness Lovers 💪</p>
+</footer>
+
+<script>
+document.querySelector(".btn").addEventListener("click", function() {
+  alert("Welcome to PowerFit Gym 💪 Start Your Fitness Journey!");
+});
+</script>
+
+</body>
+</html>
